@@ -83,6 +83,7 @@ achi.nagano.jp
 act.au
 act.edu.au
 ad.jp
+ad.vn
 adachi.tokyo.jp
 adm.br
 adm.ec
@@ -217,6 +218,7 @@ aoste.it
 ap.gov.br
 ap.gov.pl
 ap.it
+ap.vn
 aparecida.br
 api.br
 app.br
@@ -3533,6 +3535,7 @@ omotego.fukushima.jp
 omura.nagasaki.jp
 omuta.fukuoka.jp
 on.ca
+on.vn
 onagawa.miyagi.jp
 ong.br
 onga.fukuoka.jp
