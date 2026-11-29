@@ -107,6 +107,7 @@ agents.aero
 agr.br
 agrar.hu
 agri.jo
+agric.bw
 agric.za
 agrigento.it
 agro.bj
@@ -2725,6 +2726,7 @@ mb.ca
 mb.it
 mc.it
 md.us
+me.bw
 me.eg
 me.in
 me.it
@@ -4318,6 +4320,7 @@ shobara.hiroshima.jp
 shonai.fukuoka.jp
 shonai.yamagata.jp
 shoo.okayama.jp
+shop.bw
 shop.ht
 shop.hu
 shop.pl
