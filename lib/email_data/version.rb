@@ -1,5 +1,5 @@
 # frozen_string_literal: true
 
 module EmailData
-  VERSION = "1796534458.0.0"
+  VERSION = "1797160830.0.0"
 end
